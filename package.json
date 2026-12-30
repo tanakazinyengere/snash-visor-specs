@@ -1,0 +1,6 @@
+{
+  "name": "snash-visor-specs",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node logic/practice.test.mjs" }
+}

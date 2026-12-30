@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import { errorDeg, average, Fading } from '../SnashVisor/Assets/Scripts/Practice.ts';
+const head = { x: 0, y: 160, z: 0 }, ahead = { x: 0, y: 0, z: -1 };
+assert.equal(Math.round(errorDeg(head, ahead, { x: 0, y: 0, z: -200 })), 0);
+assert.equal(Math.round(errorDeg(head, ahead, { x: 200, y: 160, z: 0 })), 90);
+assert.equal(Math.round(errorDeg(head, ahead, { x: 0, y: 160, z: 200 })), 180);
+assert.deepEqual(average([{ id: 'a', deg: 10, seconds: 2 }, { id: 'b', deg: 31, seconds: 3.3 }]), { deg: 21, seconds: 2.7 });
+const f = new Fading(['door', 'chair', 'step']);
+assert.equal(f.answer('door', 5), true); assert.equal(f.light('door'), 0.5);
+assert.equal(f.answer('door', 40), false); assert.equal(f.light('door'), 1);
+assert.notEqual(f.next('door', () => 0), 'door');
+for (let i = 0; i < 3; i++) for (const id of ['door', 'chair', 'step']) f.answer(id, 0);
+assert.equal(f.done(), true);
+console.log('practice rules: all checks pass');
