@@ -306,8 +306,8 @@ export class SnashVisor extends BaseScriptComponent {
     }
     this.tone = this.speaker(this.getSceneObject(), RIGHT, false)
     this.card = this.child(this.getSceneObject(), "Card", this.headPosition().add(new vec3(0, -19, -CARD_DISTANCE)))
-    this.title = this.label(this.card, "", 88, new vec3(0, 11, 0), TEAL)
-    this.body = this.label(this.card, "", 62, new vec3(0, 4, 0), WHITE)
+    this.title = this.label(this.card, "", 120, new vec3(0, 11, 0), TEAL)
+    this.body = this.label(this.card, "", 88, new vec3(0, 4, 0), WHITE)
     NAMES.forEach((name, i) => {
       this.nameButtons.push(this.button(name, new vec3((i - 1.5) * 11.5, -4, 0), 10.5, () => this.mark(name)))
     })
@@ -324,7 +324,7 @@ export class SnashVisor extends BaseScriptComponent {
     button.size = new vec3(width, 5.5, 1)
     button.initialize()
     button.onTriggerUp.add(press)
-    this.label(object, text, 46, new vec3(0, 0, 1.2), WHITE)
+    this.label(object, text, 68, new vec3(0, 0, 1.2), WHITE)
     return object
   }
 
