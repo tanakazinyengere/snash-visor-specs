@@ -20,4 +20,4 @@ For something made for glasses there's very little to look at, and while a sound
 
 ## What's next
 
-I don't have Spectacles, so all of this has only run in Lens Studio's preview, and the next thing I'd want to know is whether left, right and distance come through properly on the real glasses, and after that what people with low vision make of it, because until then I can't say it helps anyone.
+None of this has been on real glasses yet, it's only run in Lens Studio's preview, and the next thing I'd want to know is whether left, right and distance come through properly on the real glasses, and after that what people with low vision make of it, because until then I can't say it helps anyone.

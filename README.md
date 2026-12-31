@@ -10,7 +10,7 @@ After that the markers light up and you practise, and every right answer dims on
 
 Last of all you do the dark round again and it puts the two scores side by side, in degrees off and seconds, so you can see whether it's done anything.
 
-It can't see your furniture and it won't stop you walking into it, so please don't treat it as a safety or medical gadget, and since I don't own Spectacles yet I've only run it in the preview, which means I can't tell you how it'll feel on real glasses.
+It can't see your furniture and it won't stop you walking into it, so please don't treat it as a safety or medical gadget, and it's only been run in the preview and not on real glasses, which means I can't tell you how it'll feel on real glasses.
 
 ## Run it
 
